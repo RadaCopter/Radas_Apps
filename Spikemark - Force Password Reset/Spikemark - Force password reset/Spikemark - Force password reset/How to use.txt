@@ -1,0 +1,13 @@
+Spikemark - Force password reset
+
+Use this if you can't log in to Spikemark. It sets a user to "reset password at next login".
+
+1. Right-click this zip and choose Extract All (don't run it from inside the zip).
+   If Windows warns about the files, right-click the zip first, choose Properties, tick Unblock, click OK.
+2. Double-click "Spikemark - Force password reset.bat" in the extracted folder.
+   If Windows shows "Windows protected your PC", click More info > Run anyway.
+   If Spikemark runs under another Windows user (e.g. SpikemarkAuto), right-click the .bat > Run as administrator.
+3. If Spikemark is open, close it (or click "Close Spikemark" in the tool).
+4. Tick the user(s) to reset and click "Set reset for ticked users". A backup of Users.json is made first.
+5. Open Spikemark, type the username (case-sensitive), leave the password blank and click Log In.
+   Set the new password, log in, then (if wanted) Administration > Disable Authorization.
